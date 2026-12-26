@@ -1,0 +1,10 @@
+Step,Field,Rows_Affected,Before,After,Reason
+1,File,180519,DataCoSupplyChainDataset.csv (53 columns),"180,519 order lines loaded",Raw file from the published DataCo dataset (see README for DOI and licence)
+2,order_date / ship_date,180519,text timestamps 'order date (DateOrders)',"date, year, month, month name, weekday, hour; 0 unparseable",Split timestamps into date and calendar parts for trend and seasonality analysis
+3,categorical fields,180519,8 text dimensions,"trimmed text: market, region, country, segment, department, category, shipping mode, order status, payment type, delivery status",Whitespace stripped so grouping keys match exactly
+4,profit_margin,180519,Order Profit Per Order and Sales,"profit / sales, per order line",Derived margin so profit can be compared across order sizes
+5,negative profit lines,33784,profit < 0,"kept, not clipped (33,784 lines, 18.7% of the file)","Loss-making lines are real trading outcomes and are part of the analysis, not errors"
+6,days_scheduled / days_actual,180519,'Days for shipment (scheduled)' and 'Days for shipping (real)',kept as integers; delay_days = actual - scheduled,The published scheduled-versus-actual pair is the only lead-time measure in the dataset
+7,late / cancelled / advance / on_time,180519,Delivery Status text,"4 flags; Late_delivery_risk matches the late flag on 180,519 of 180,519 rows",Flags make the status counts usable in pivots and charts
+8,dropped columns,180519,"Customer Email, Customer Password, Customer Fname, Customer Lname, Customer Street, Customer Zipcode, Order Zipcode, Customer City, Customer State, Order City, Order State, Latitude, Longitude, Product Image, Product Description",removed from the cleaned file,Personal and contact fields are not needed for an operations analysis; Product Description is empty in every row; free-text addresses and coordinates add no analytical value
+9,Output,180519,53 raw columns,31 analysis columns,Final cleaned dataset used by the workbook

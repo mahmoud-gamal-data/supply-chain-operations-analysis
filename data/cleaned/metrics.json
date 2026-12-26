@@ -1,0 +1,1136 @@
+{
+ "raw_rows": 180519,
+ "clean_rows": 180519,
+ "clean_cols": 31,
+ "orders": 65752,
+ "customers": 20652,
+ "date_min": "2015-01-01",
+ "date_max": "2018-01-31",
+ "months": 37,
+ "late_lines": 98977,
+ "late_rate": 54.8,
+ "on_time_lines": 32196,
+ "on_time_rate": 17.8,
+ "advance_lines": 41592,
+ "advance_rate": 23.0,
+ "cancelled_lines": 7754,
+ "cancel_rate": 4.3,
+ "avg_scheduled": 2.93,
+ "avg_actual": 3.5,
+ "avg_delay_late": 1.62,
+ "median_delay_late": 1.0,
+ "max_delay": 4,
+ "min_delay": -2,
+ "sales_total": 36784735.01,
+ "profit_total": 3966902.97,
+ "margin": 10.8,
+ "avg_order_value": 203.77,
+ "late_sales": 20126395.27,
+ "late_sales_share": 54.7,
+ "late_profit": 2140051.68,
+ "late_margin": 10.6,
+ "neg_profit_lines": 33784,
+ "neg_profit_share": 18.7,
+ "mode": [
+  {
+   "shipping_mode": "Standard Class",
+   "lines": 107752,
+   "late": 41023,
+   "cancelled": 4599,
+   "sales": 22022391.879809294,
+   "profit": 2370454.452803965,
+   "avg_sched": 4.0,
+   "avg_act": 4.0,
+   "late_rate": 38.1,
+   "share_lines": 59.7,
+   "share_sales": 59.9,
+   "margin": 10.8,
+   "avg_delay": 0.0
+  },
+  {
+   "shipping_mode": "Second Class",
+   "lines": 35216,
+   "late": 26987,
+   "cancelled": 1410,
+   "sales": 7145444.818358915,
+   "profit": 750308.170265433,
+   "avg_sched": 2.0,
+   "avg_act": 3.99,
+   "late_rate": 76.6,
+   "share_lines": 19.5,
+   "share_sales": 19.4,
+   "margin": 10.5,
+   "avg_delay": 1.99
+  },
+  {
+   "shipping_mode": "First Class",
+   "lines": 27814,
+   "late": 26513,
+   "cancelled": 1301,
+   "sales": 5674369.758202553,
+   "profit": 643121.920739061,
+   "avg_sched": 1.0,
+   "avg_act": 2.0,
+   "late_rate": 95.3,
+   "share_lines": 15.4,
+   "share_sales": 15.4,
+   "margin": 11.3,
+   "avg_delay": 1.0
+  },
+  {
+   "shipping_mode": "Same Day",
+   "lines": 9737,
+   "late": 4454,
+   "cancelled": 444,
+   "sales": 1942528.557009085,
+   "profit": 203018.430241898,
+   "avg_sched": 0.0,
+   "avg_act": 0.48,
+   "late_rate": 45.7,
+   "share_lines": 5.4,
+   "share_sales": 5.3,
+   "margin": 10.5,
+   "avg_delay": 0.48
+  }
+ ],
+ "status_matrix": {
+  "index": [
+   "Standard Class",
+   "Second Class",
+   "First Class",
+   "Same Day"
+  ],
+  "columns": [
+   "Advance shipping",
+   "Late delivery",
+   "Shipping canceled",
+   "Shipping on time"
+  ],
+  "data": [
+   [
+    41592,
+    41023,
+    4599,
+    20538
+   ],
+   [
+    0,
+    26987,
+    1410,
+    6819
+   ],
+   [
+    0,
+    26513,
+    1301,
+    0
+   ],
+   [
+    0,
+    4454,
+    444,
+    4839
+   ]
+  ]
+ },
+ "market": [
+  {
+   "market": "Europe",
+   "lines": 50252,
+   "late": 27743,
+   "sales": 10872396.79565504,
+   "profit": 1169442.960997907,
+   "avg_sched": 2.9167794316644113,
+   "avg_act": 3.4876223831887287,
+   "late_rate": 55.2,
+   "late_sales": 5979286.6,
+   "late_sales_share": 55.0,
+   "share_sales": 29.6,
+   "margin": 10.8,
+   "avg_delay": 0.57
+  },
+  {
+   "market": "Pacific Asia",
+   "lines": 41260,
+   "late": 22712,
+   "sales": 8273743.740617017,
+   "profit": 857753.441107099,
+   "avg_sched": 2.93114396509937,
+   "avg_act": 3.5005089675230248,
+   "late_rate": 55.0,
+   "late_sales": 4552199.7,
+   "late_sales_share": 55.0,
+   "share_sales": 22.5,
+   "margin": 10.4,
+   "avg_delay": 0.57
+  },
+  {
+   "market": "USCA",
+   "lines": 25799,
+   "late": 14138,
+   "sales": 5066528.710962289,
+   "profit": 564313.780381358,
+   "avg_sched": 2.915849451529129,
+   "avg_act": 3.4847087096399085,
+   "late_rate": 54.8,
+   "late_sales": 2757674.06,
+   "late_sales_share": 54.4,
+   "share_sales": 13.8,
+   "margin": 11.1,
+   "avg_delay": 0.57
+  },
+  {
+   "market": "Africa",
+   "lines": 11614,
+   "late": 6340,
+   "sales": 2294452.925203156,
+   "profit": 252071.180072451,
+   "avg_sched": 2.9511796108145343,
+   "avg_act": 3.5111933872912005,
+   "late_rate": 54.6,
+   "late_sales": 1248052.23,
+   "late_sales_share": 54.4,
+   "share_sales": 6.2,
+   "margin": 11.0,
+   "avg_delay": 0.56
+  },
+  {
+   "market": "LATAM",
+   "lines": 51594,
+   "late": 28044,
+   "sales": 10277612.840942344,
+   "profit": 1123321.611491542,
+   "avg_sched": 2.9507307051207503,
+   "avg_act": 3.508566887622592,
+   "late_rate": 54.4,
+   "late_sales": 5589182.68,
+   "late_sales_share": 54.4,
+   "share_sales": 27.9,
+   "margin": 10.9,
+   "avg_delay": 0.56
+  }
+ ],
+ "segment": [
+  {
+   "customer_segment": "Consumer",
+   "lines": 93504,
+   "late": 51248,
+   "sales": 19095790.15517331,
+   "profit": 2073487.671913526,
+   "late_rate": 54.8,
+   "share_lines": 51.8,
+   "margin": 10.9
+  },
+  {
+   "customer_segment": "Corporate",
+   "lines": 54789,
+   "late": 29982,
+   "sales": 11168406.84299083,
+   "profit": 1202574.961506601,
+   "late_rate": 54.7,
+   "share_lines": 30.4,
+   "margin": 10.8
+  },
+  {
+   "customer_segment": "Home Office",
+   "lines": 32226,
+   "late": 17747,
+   "sales": 6520538.015215706,
+   "profit": 690840.34063023,
+   "late_rate": 55.1,
+   "share_lines": 17.9,
+   "margin": 10.6
+  }
+ ],
+ "department": [
+  {
+   "department": "Fan Shop",
+   "lines": 66861,
+   "late": 36623,
+   "sales": 17113870.9400085,
+   "profit": 1834155.435832602,
+   "late_rate": 54.8,
+   "share_sales": 46.5,
+   "margin": 10.7
+  },
+  {
+   "department": "Apparel",
+   "lines": 48998,
+   "late": 26825,
+   "sales": 7976255.34123187,
+   "profit": 881882.929553232,
+   "late_rate": 54.7,
+   "share_sales": 21.7,
+   "margin": 11.1
+  },
+  {
+   "department": "Golf",
+   "lines": 33220,
+   "late": 18198,
+   "sales": 4609028.24208808,
+   "profit": 497523.559854865,
+   "late_rate": 54.8,
+   "share_sales": 12.5,
+   "margin": 10.8
+  },
+  {
+   "department": "Footwear",
+   "lines": 14525,
+   "late": 7949,
+   "sales": 4006498.76768976,
+   "profit": 410222.498623957,
+   "late_rate": 54.7,
+   "share_sales": 10.9,
+   "margin": 10.2
+  },
+  {
+   "department": "Outdoors",
+   "lines": 9686,
+   "late": 5375,
+   "sales": 1253351.449835466,
+   "profit": 145251.460058594,
+   "late_rate": 55.5,
+   "share_sales": 3.4,
+   "margin": 11.6
+  },
+  {
+   "department": "Technology",
+   "lines": 1465,
+   "late": 806,
+   "sales": 1039598.9671439,
+   "profit": 113170.01004234,
+   "late_rate": 55.0,
+   "share_sales": 2.8,
+   "margin": 10.9
+  },
+  {
+   "department": "Fitness",
+   "lines": 2479,
+   "late": 1377,
+   "sales": 397050.89187645,
+   "profit": 46538.060136638,
+   "late_rate": 55.5,
+   "share_sales": 1.1,
+   "margin": 11.7
+  },
+  {
+   "department": "Discs Shop",
+   "lines": 2026,
+   "late": 1103,
+   "sales": 228887.72970846,
+   "profit": 24193.120007457,
+   "late_rate": 54.4,
+   "share_sales": 0.6,
+   "margin": 10.6
+  },
+  {
+   "department": "Health and Beauty",
+   "lines": 362,
+   "late": 202,
+   "sales": 106080.483077,
+   "profit": 9493.629974264,
+   "late_rate": 55.8,
+   "share_sales": 0.3,
+   "margin": 8.9
+  },
+  {
+   "department": "Pet Shop",
+   "lines": 492,
+   "late": 290,
+   "sales": 41524.80075276,
+   "profit": 3589.259958614,
+   "late_rate": 58.9,
+   "share_sales": 0.1,
+   "margin": 8.6
+  },
+  {
+   "department": "Book Shop",
+   "lines": 405,
+   "late": 229,
+   "sales": 12587.3999676,
+   "profit": 883.010007794,
+   "late_rate": 56.5,
+   "share_sales": 0.0,
+   "margin": 7.0
+  }
+ ],
+ "region": [
+  {
+   "order_region": "Western Europe",
+   "lines": 27109,
+   "late": 15140,
+   "sales": 5894380.765107667,
+   "late_sales": 3292013.64,
+   "late_rate": 55.8
+  },
+  {
+   "order_region": "Central America",
+   "lines": 28341,
+   "late": 15518,
+   "sales": 5665712.101056057,
+   "late_sales": 3110260.23,
+   "late_rate": 54.8
+  },
+  {
+   "order_region": "South America",
+   "lines": 14935,
+   "late": 8111,
+   "sales": 2960881.407628394,
+   "late_sales": 1606545.92,
+   "late_rate": 54.3
+  },
+  {
+   "order_region": "Northern Europe",
+   "lines": 9792,
+   "late": 5292,
+   "sales": 2155830.648588132,
+   "late_sales": 1153862.62,
+   "late_rate": 54.0
+  },
+  {
+   "order_region": "Southern Europe",
+   "lines": 9431,
+   "late": 5129,
+   "sales": 2047918.816884261,
+   "late_sales": 1100896.57,
+   "late_rate": 54.4
+  },
+  {
+   "order_region": "Oceania",
+   "lines": 10148,
+   "late": 5482,
+   "sales": 2016654.199561614,
+   "late_sales": 1079244.38,
+   "late_rate": 54.0
+  },
+  {
+   "order_region": "Southeast Asia",
+   "lines": 9539,
+   "late": 5297,
+   "sales": 1932495.566839391,
+   "late_sales": 1073898.39,
+   "late_rate": 55.5
+  },
+  {
+   "order_region": "Caribbean",
+   "lines": 8318,
+   "late": 4415,
+   "sales": 1651019.332257893,
+   "late_sales": 872376.53,
+   "late_rate": 53.1
+  },
+  {
+   "order_region": "South Asia",
+   "lines": 7731,
+   "late": 4350,
+   "sales": 1553680.920196465,
+   "late_sales": 871471.66,
+   "late_rate": 56.3
+  },
+  {
+   "order_region": "West of USA",
+   "lines": 7993,
+   "late": 4313,
+   "sales": 1571415.961382784,
+   "late_sales": 838331.37,
+   "late_rate": 54.0
+  },
+  {
+   "order_region": "Eastern Asia",
+   "lines": 7280,
+   "late": 3955,
+   "sales": 1486401.338173953,
+   "late_sales": 811474.28,
+   "late_rate": 54.3
+  },
+  {
+   "order_region": "East of USA",
+   "lines": 6915,
+   "late": 3849,
+   "sales": 1371111.987017012,
+   "late_sales": 754079.34,
+   "late_rate": 55.7
+  },
+  {
+   "order_region": "West Asia",
+   "lines": 6009,
+   "late": 3322,
+   "sales": 1174671.783648904,
+   "late_sales": 656377.29,
+   "late_rate": 55.3
+  },
+  {
+   "order_region": "US Center",
+   "lines": 5887,
+   "late": 3252,
+   "sales": 1151355.773328393,
+   "late_sales": 638504.17,
+   "late_rate": 55.2
+  },
+  {
+   "order_region": "South of  USA",
+   "lines": 4045,
+   "late": 2256,
+   "sales": 785783.94566033,
+   "late_sales": 436088.15,
+   "late_rate": 55.8
+  },
+  {
+   "order_region": "Eastern Europe",
+   "lines": 3920,
+   "late": 2182,
+   "sales": 774266.56507498,
+   "late_sales": 432513.77,
+   "late_rate": 55.7
+  },
+  {
+   "order_region": "West Africa",
+   "lines": 3696,
+   "late": 1953,
+   "sales": 727951.194232003,
+   "late_sales": 384741.86,
+   "late_rate": 52.8
+  },
+  {
+   "order_region": "North Africa",
+   "lines": 3232,
+   "late": 1762,
+   "sales": 634752.222587971,
+   "late_sales": 341470.33,
+   "late_rate": 54.5
+  },
+  {
+   "order_region": "East Africa",
+   "lines": 1852,
+   "late": 1036,
+   "sales": 376234.897484002,
+   "late_sales": 210443.89,
+   "late_rate": 55.9
+  },
+  {
+   "order_region": "Central Africa",
+   "lines": 1677,
+   "late": 972,
+   "sales": 327263.01639366,
+   "late_sales": 187688.32,
+   "late_rate": 58.0
+  },
+  {
+   "order_region": "Southern Africa",
+   "lines": 1157,
+   "late": 617,
+   "sales": 228251.59450551998,
+   "late_sales": 123707.83,
+   "late_rate": 53.3
+  },
+  {
+   "order_region": "Canada",
+   "lines": 959,
+   "late": 468,
+   "sales": 186861.04357377,
+   "late_sales": 90671.02,
+   "late_rate": 48.8
+  },
+  {
+   "order_region": "Central Asia",
+   "lines": 553,
+   "late": 306,
+   "sales": 109839.93219669,
+   "late_sales": 59733.7,
+   "late_rate": 55.3
+  }
+ ],
+ "delay": [
+  {
+   "delay_days": -2,
+   "lines": 20873,
+   "share": 12.1,
+   "cum_share": 12.1
+  },
+  {
+   "delay_days": -1,
+   "lines": 20719,
+   "share": 12.0,
+   "cum_share": 24.1
+  },
+  {
+   "delay_days": 0,
+   "lines": 32196,
+   "share": 18.6,
+   "cum_share": 42.7
+  },
+  {
+   "delay_days": 1,
+   "lines": 57957,
+   "share": 33.5,
+   "cum_share": 76.2
+  },
+  {
+   "delay_days": 2,
+   "lines": 27551,
+   "share": 15.9,
+   "cum_share": 92.1
+  },
+  {
+   "delay_days": 3,
+   "lines": 6772,
+   "share": 3.9,
+   "cum_share": 96.0
+  },
+  {
+   "delay_days": 4,
+   "lines": 6697,
+   "share": 3.9,
+   "cum_share": 99.9
+  }
+ ],
+ "delivered_lines": 172765,
+ "delivered_late_rate": 57.3,
+ "month": [
+  {
+   "order_month": "2015-01",
+   "lines": 5322,
+   "orders": 1787,
+   "sales": 1051590.080197363,
+   "late": 2880,
+   "profit": 111660.740131745,
+   "late_rate": 54.1,
+   "comparable": "yes",
+   "label": "Jan 15"
+  },
+  {
+   "order_month": "2015-02",
+   "lines": 4729,
+   "orders": 1585,
+   "sales": 927009.898168041,
+   "late": 2594,
+   "profit": 99140.660195881,
+   "late_rate": 54.9,
+   "comparable": "yes",
+   "label": "Feb 15"
+  },
+  {
+   "order_month": "2015-03",
+   "lines": 5362,
+   "orders": 1781,
+   "sales": 1051253.690334273,
+   "late": 2936,
+   "profit": 113778.210191127,
+   "late_rate": 54.8,
+   "comparable": "yes",
+   "label": "Mar 15"
+  },
+  {
+   "order_month": "2015-04",
+   "lines": 5126,
+   "orders": 1710,
+   "sales": 1014463.279822583,
+   "late": 2760,
+   "profit": 108083.679956629,
+   "late_rate": 53.8,
+   "comparable": "yes",
+   "label": "Apr 15"
+  },
+  {
+   "order_month": "2015-05",
+   "lines": 5357,
+   "orders": 1776,
+   "sales": 1050478.44015248,
+   "late": 2951,
+   "profit": 112147.900143277,
+   "late_rate": 55.1,
+   "comparable": "yes",
+   "label": "May 15"
+  },
+  {
+   "order_month": "2015-06",
+   "lines": 5134,
+   "orders": 1725,
+   "sales": 1024006.169832033,
+   "late": 2778,
+   "profit": 110147.160313142,
+   "late_rate": 54.1,
+   "comparable": "yes",
+   "label": "Jun 15"
+  },
+  {
+   "order_month": "2015-07",
+   "lines": 5299,
+   "orders": 1763,
+   "sales": 1038081.190095872,
+   "late": 2939,
+   "profit": 115624.059878668,
+   "late_rate": 55.5,
+   "comparable": "yes",
+   "label": "Jul 15"
+  },
+  {
+   "order_month": "2015-08",
+   "lines": 5273,
+   "orders": 1762,
+   "sales": 1029494.690638762,
+   "late": 2936,
+   "profit": 117979.770301531,
+   "late_rate": 55.7,
+   "comparable": "yes",
+   "label": "Aug 15"
+  },
+  {
+   "order_month": "2015-09",
+   "lines": 5140,
+   "orders": 1706,
+   "sales": 1018338.599974533,
+   "late": 2914,
+   "profit": 113467.940118142,
+   "late_rate": 56.7,
+   "comparable": "yes",
+   "label": "Sep 15"
+  },
+  {
+   "order_month": "2015-10",
+   "lines": 5302,
+   "orders": 1775,
+   "sales": 1049154.27043329,
+   "late": 2906,
+   "profit": 101757.87003983899,
+   "late_rate": 54.8,
+   "comparable": "yes",
+   "label": "Oct 15"
+  },
+  {
+   "order_month": "2015-11",
+   "lines": 5235,
+   "orders": 1729,
+   "sales": 1029120.240618734,
+   "late": 2841,
+   "profit": 104427.360119529,
+   "late_rate": 54.3,
+   "comparable": "yes",
+   "label": "Nov 15"
+  },
+  {
+   "order_month": "2015-12",
+   "lines": 5371,
+   "orders": 1805,
+   "sales": 1057840.880614801,
+   "late": 2937,
+   "profit": 110641.549880989,
+   "late_rate": 54.7,
+   "comparable": "yes",
+   "label": "Dec 15"
+  },
+  {
+   "order_month": "2016-01",
+   "lines": 5317,
+   "orders": 1772,
+   "sales": 1046308.250500212,
+   "late": 2955,
+   "profit": 106780.950228697,
+   "late_rate": 55.6,
+   "comparable": "yes",
+   "label": "Jan 16"
+  },
+  {
+   "order_month": "2016-02",
+   "lines": 4894,
+   "orders": 1650,
+   "sales": 968542.849025412,
+   "late": 2650,
+   "profit": 86809.490641663,
+   "late_rate": 54.1,
+   "comparable": "yes",
+   "label": "Feb 16"
+  },
+  {
+   "order_month": "2016-03",
+   "lines": 5210,
+   "orders": 1764,
+   "sales": 1025853.120817973,
+   "late": 2905,
+   "profit": 101259.99024981,
+   "late_rate": 55.8,
+   "comparable": "yes",
+   "label": "Mar 16"
+  },
+  {
+   "order_month": "2016-04",
+   "lines": 5097,
+   "orders": 1706,
+   "sales": 1001211.579778363,
+   "late": 2815,
+   "profit": 114976.619906938,
+   "late_rate": 55.2,
+   "comparable": "yes",
+   "label": "Apr 16"
+  },
+  {
+   "order_month": "2016-05",
+   "lines": 5302,
+   "orders": 1763,
+   "sales": 1029400.200723323,
+   "late": 2951,
+   "profit": 110716.120111335,
+   "late_rate": 55.7,
+   "comparable": "yes",
+   "label": "May 16"
+  },
+  {
+   "order_month": "2016-06",
+   "lines": 5054,
+   "orders": 1690,
+   "sales": 1003059.550005001,
+   "late": 2873,
+   "profit": 104196.070108119,
+   "late_rate": 56.8,
+   "comparable": "yes",
+   "label": "Jun 16"
+  },
+  {
+   "order_month": "2016-07",
+   "lines": 5305,
+   "orders": 1758,
+   "sales": 1045715.620862,
+   "late": 2755,
+   "profit": 119941.720183092,
+   "late_rate": 51.9,
+   "comparable": "yes",
+   "label": "Jul 16"
+  },
+  {
+   "order_month": "2016-08",
+   "lines": 5334,
+   "orders": 1766,
+   "sales": 1048200.251113612,
+   "late": 2948,
+   "profit": 110729.540117032,
+   "late_rate": 55.3,
+   "comparable": "yes",
+   "label": "Aug 16"
+  },
+  {
+   "order_month": "2016-09",
+   "lines": 5160,
+   "orders": 1730,
+   "sales": 1002397.039938014,
+   "late": 2837,
+   "profit": 123384.709977059,
+   "late_rate": 55.0,
+   "comparable": "yes",
+   "label": "Sep 16"
+  },
+  {
+   "order_month": "2016-10",
+   "lines": 5398,
+   "orders": 1776,
+   "sales": 1048130.550406502,
+   "late": 2957,
+   "profit": 116781.970048187,
+   "late_rate": 54.8,
+   "comparable": "yes",
+   "label": "Oct 16"
+  },
+  {
+   "order_month": "2016-11",
+   "lines": 5210,
+   "orders": 1721,
+   "sales": 1047590.141074611,
+   "late": 2846,
+   "profit": 109539.199962309,
+   "late_rate": 54.6,
+   "comparable": "yes",
+   "label": "Nov 16"
+  },
+  {
+   "order_month": "2016-12",
+   "lines": 5269,
+   "orders": 1763,
+   "sales": 1037408.170125002,
+   "late": 2954,
+   "profit": 105002.68993700799,
+   "late_rate": 56.1,
+   "comparable": "yes",
+   "label": "Dec 16"
+  },
+  {
+   "order_month": "2017-01",
+   "lines": 5217,
+   "orders": 1745,
+   "sales": 1029698.020147722,
+   "late": 2797,
+   "profit": 114843.850276999,
+   "late_rate": 53.6,
+   "comparable": "yes",
+   "label": "Jan 17"
+  },
+  {
+   "order_month": "2017-02",
+   "lines": 4906,
+   "orders": 1614,
+   "sales": 992534.898790352,
+   "late": 2682,
+   "profit": 115111.070097214,
+   "late_rate": 54.7,
+   "comparable": "yes",
+   "label": "Feb 17"
+  },
+  {
+   "order_month": "2017-03",
+   "lines": 5347,
+   "orders": 1782,
+   "sales": 1048004.781065341,
+   "late": 2955,
+   "profit": 118688.90021145,
+   "late_rate": 55.3,
+   "comparable": "yes",
+   "label": "Mar 17"
+  },
+  {
+   "order_month": "2017-04",
+   "lines": 5212,
+   "orders": 1739,
+   "sales": 1038321.620870051,
+   "late": 2803,
+   "profit": 115961.06019266699,
+   "late_rate": 53.8,
+   "comparable": "yes",
+   "label": "Apr 17"
+  },
+  {
+   "order_month": "2017-05",
+   "lines": 5317,
+   "orders": 1763,
+   "sales": 1105485.32189609,
+   "late": 2843,
+   "profit": 115014.64001427,
+   "late_rate": 53.5,
+   "comparable": "yes",
+   "label": "May 17"
+  },
+  {
+   "order_month": "2017-06",
+   "lines": 4951,
+   "orders": 1676,
+   "sales": 1032086.4903108199,
+   "late": 2649,
+   "profit": 110399.290304686,
+   "late_rate": 53.5,
+   "comparable": "yes",
+   "label": "Jun 17"
+  },
+  {
+   "order_month": "2017-07",
+   "lines": 5318,
+   "orders": 1776,
+   "sales": 1104373.36097925,
+   "late": 2913,
+   "profit": 113026.700038081,
+   "late_rate": 54.8,
+   "comparable": "yes",
+   "label": "Jul 17"
+  },
+  {
+   "order_month": "2017-08",
+   "lines": 5305,
+   "orders": 1768,
+   "sales": 1109337.17125681,
+   "late": 2994,
+   "profit": 131501.160211149,
+   "late_rate": 56.4,
+   "comparable": "yes",
+   "label": "Aug 17"
+  },
+  {
+   "order_month": "2017-09",
+   "lines": 5189,
+   "orders": 1723,
+   "sales": 1143775.10762319,
+   "late": 2814,
+   "profit": 122462.390152852,
+   "late_rate": 54.2,
+   "comparable": "yes",
+   "label": "Sep 17"
+  },
+  {
+   "order_month": "2017-10",
+   "lines": 2255,
+   "orders": 2101,
+   "sales": 1073994.1690205599,
+   "late": 1210,
+   "profit": 113447.169882532,
+   "late_rate": 53.7,
+   "comparable": "no",
+   "label": "Oct 17"
+  },
+  {
+   "order_month": "2017-11",
+   "lines": 2055,
+   "orders": 2055,
+   "sales": 626914.38366701,
+   "late": 1132,
+   "profit": 67791.250204682,
+   "late_rate": 55.1,
+   "comparable": "no",
+   "label": "Nov 17"
+  },
+  {
+   "order_month": "2017-12",
+   "lines": 2124,
+   "orders": 2124,
+   "sales": 503910.81734302,
+   "late": 1172,
+   "profit": 65837.629744941,
+   "late_rate": 55.2,
+   "comparable": "no",
+   "label": "Dec 17"
+  },
+  {
+   "order_month": "2018-01",
+   "lines": 2123,
+   "orders": 2123,
+   "sales": 331650.11515684,
+   "late": 1195,
+   "profit": 33841.889977086,
+   "late_rate": 56.3,
+   "comparable": "no",
+   "label": "Jan 18"
+  }
+ ],
+ "best_month": "Oct 16",
+ "best_month_lines": 5398,
+ "worst_month": "Nov 17",
+ "worst_month_lines": 2055,
+ "dow": [
+  {
+   "order_day_of_week": "Monday",
+   "lines": 25786,
+   "late": 14196,
+   "late_rate": 55.1
+  },
+  {
+   "order_day_of_week": "Tuesday",
+   "lines": 25622,
+   "late": 13913,
+   "late_rate": 54.3
+  },
+  {
+   "order_day_of_week": "Wednesday",
+   "lines": 25587,
+   "late": 14011,
+   "late_rate": 54.8
+  },
+  {
+   "order_day_of_week": "Thursday",
+   "lines": 25752,
+   "late": 14165,
+   "late_rate": 55.0
+  },
+  {
+   "order_day_of_week": "Friday",
+   "lines": 25925,
+   "late": 14303,
+   "late_rate": 55.2
+  },
+  {
+   "order_day_of_week": "Saturday",
+   "lines": 25901,
+   "late": 14089,
+   "late_rate": 54.4
+  },
+  {
+   "order_day_of_week": "Sunday",
+   "lines": 25946,
+   "late": 14300,
+   "late_rate": 55.1
+  }
+ ],
+ "status_mix": [
+  {
+   "delivery_status": "Late delivery",
+   "lines": 98977,
+   "sales": 20126395.26523882,
+   "profit": 2140051.681696771,
+   "share": 54.8,
+   "margin": 10.6
+  },
+  {
+   "delivery_status": "Shipping on time",
+   "lines": 32196,
+   "sales": 6570026.49698061,
+   "profit": 731143.671038579,
+   "share": 17.8,
+   "margin": 11.1
+  },
+  {
+   "delivery_status": "Advance shipping",
+   "lines": 41592,
+   "sales": 8518007.891258864,
+   "profit": 935225.281133781,
+   "share": 23.0,
+   "margin": 11.0
+  },
+  {
+   "delivery_status": "Shipping canceled",
+   "lines": 7754,
+   "sales": 1570305.35990155,
+   "profit": 160482.340181226,
+   "share": 4.3,
+   "margin": 10.2
+  }
+ ],
+ "status": [
+  {
+   "order_status": "COMPLETE",
+   "lines": 59491,
+   "sales": 12095314.950843364,
+   "share": 33.0
+  },
+  {
+   "order_status": "PENDING_PAYMENT",
+   "lines": 39832,
+   "sales": 8106697.5552908,
+   "share": 22.1
+  },
+  {
+   "order_status": "PROCESSING",
+   "lines": 21902,
+   "sales": 4504063.746151682,
+   "share": 12.1
+  },
+  {
+   "order_status": "PENDING",
+   "lines": 20227,
+   "sales": 4120532.869502395,
+   "share": 11.2
+  },
+  {
+   "order_status": "CLOSED",
+   "lines": 19616,
+   "sales": 4022624.166706608,
+   "share": 10.9
+  },
+  {
+   "order_status": "ON_HOLD",
+   "lines": 9804,
+   "sales": 1981542.708006305,
+   "share": 5.4
+  },
+  {
+   "order_status": "SUSPECTED_FRAUD",
+   "lines": 4062,
+   "sales": 825934.95578134,
+   "share": 2.3
+  },
+  {
+   "order_status": "CANCELED",
+   "lines": 3692,
+   "sales": 744370.40412021,
+   "share": 2.0
+  },
+  {
+   "order_status": "PAYMENT_REVIEW",
+   "lines": 1893,
+   "sales": 383653.656977141,
+   "share": 1.0
+  }
+ ]
+}
